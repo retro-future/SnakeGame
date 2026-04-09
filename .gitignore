@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider
+.idea/
+.vscode/
+*.sln.iml
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Local user-specific files
+local.settings.json
+appsettings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
